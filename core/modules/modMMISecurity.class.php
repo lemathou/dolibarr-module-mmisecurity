@@ -402,7 +402,7 @@ class modMMISecurity extends DolibarrModules
 	{
 		global $conf, $langs;
 
-		require_once __DIR__.'/../../lib/mmi_parameters.lib.php';
+		require_once __DIR__.'/../../../mmicommon/lib/mmi_parameters.lib.php';
 		$paramFile = __DIR__.'/../../core/parameters.inc.php';
 		if (is_file($paramFile)) {
 			$arrayofparameters = array();
